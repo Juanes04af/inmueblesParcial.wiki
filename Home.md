@@ -1,3 +1,7 @@
+# VIDEO DESARROLLO
+
+https://youtu.be/1E0uP5xealI
+
 # DIAGRAMA HEXAGONAL
 
 <img width="2497" height="602" alt="HEXA drawio" src="https://github.com/user-attachments/assets/9d7dc7c2-0fcf-4fa9-922f-9c602a411c26" />
